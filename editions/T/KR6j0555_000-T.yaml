@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0555/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 能淨一切眼疾病陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1324.xml
+    old_id: T21n1324
+hash: sha256:99ac326be7f2a0cbf5a6706c7d605a08775d5135545e683906b6cb778d557e5c

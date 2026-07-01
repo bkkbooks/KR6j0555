@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0555/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0555/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 能淨一切眼疾病陀羅尼經
+  identifiers:
+    krp: KR6j0555
+    cbeta: T21n1324
+    cbeta_old_id: T21n1324
+    authorityid: CA0002346
+    json_key: T1324
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1324.xml
+    old_id: T21n1324
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0555_000-T.yaml, hash: 'sha256:99ac326be7f2a0cbf5a6706c7d605a08775d5135545e683906b6cb778d557e5c'}
+  - {seq: 1, filename: KR6j0555_001-T.yaml, hash: 'sha256:f8b8c300937e2ea9f6c6e0a450045e02ca82040a407fd2ff955a656702b3be0e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0555_000-T.markers.yaml, hash: 'sha256:8f0af39369bf259714d9df4dc27556e44b585d5fbad703179275f30fdc57f84d'}
+  - {seq: 1, role: markers, filename: assets/KR6j0555_001-T.markers.yaml, hash: 'sha256:3e5cd9d132b71be3ae3e7eca03f1e7f7672e1f7dd50eb09a5bf09fa1f842af9a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0555_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 632
+  label: 能淨一切眼疾病陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:856d8aa700538bf462eb02372693c8d621d0fa1060c04870567c70cbad398460
