@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0555_000.yaml, hash: 'sha256:99ac326be7f2a0cbf5a6706c7d605a08775d5135545e683906b6cb778d557e5c'}
-  - {seq: 1, filename: KR6j0555_001.yaml, hash: 'sha256:18fb382e1658929f484a0a0135d49f31e2b8337cc038a7ca4f78876f0a359fff'}
+  - {seq: 1, filename: KR6j0555_001.yaml, hash: 'sha256:f8b8c300937e2ea9f6c6e0a450045e02ca82040a407fd2ff955a656702b3be0e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0555_001.markers.yaml, hash: 'sha256:c5fce28b1bc28ec187b9bcd8f31a26f637e03615d3f1d1c0d8cde02e91d2c205'}
+  - {seq: 0, role: markers, filename: assets/KR6j0555_000.markers.yaml, hash: 'sha256:3b3e83f018c5990a37a2b8f47ec9ea73ed7a97630ffdf75de3a7b2be7a71895a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0555_001.markers.yaml, hash: 'sha256:fbf325904506f41abcd741ff4f4818910291fc07d2a3facb74580dd295a07b1e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 能淨一切眼疾病陀羅尼經
   type: juan
   level: 1
-hash: sha256:246c83bdfaa801194263631a4bdcd6548cabf37921e314220fc7af97b7676baa
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:590b853601345f7bdd707a29fda4fcd0fe46cf0cdd7b2f6cb072a8bba5de6d0a
