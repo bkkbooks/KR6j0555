@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0555/v1
 canonical_location: https://kanripo.org/bkk/KR6j0555/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 能淨一切眼疾病陀羅尼經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0555_000.yaml, hash: 'sha256:99ac326be7f2a0cbf5a6706c7d605a08775d5135545e683906b6cb778d557e5c'}
-  - {seq: 1, filename: KR6j0555_001.yaml, hash: 'sha256:f8b8c300937e2ea9f6c6e0a450045e02ca82040a407fd2ff955a656702b3be0e'}
+  - {seq: 1, filename: KR6j0555_001.yaml, hash: 'sha256:b466527e45a17751fcc0e6a8426c78e6c254bfa1b3fd1d9df66aeccdd3f29804'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0555_000.markers.yaml, hash: 'sha256:3b3e83f018c5990a37a2b8f47ec9ea73ed7a97630ffdf75de3a7b2be7a71895a'}
-  - {seq: 1, role: markers, filename: assets/KR6j0555_001.markers.yaml, hash: 'sha256:fbf325904506f41abcd741ff4f4818910291fc07d2a3facb74580dd295a07b1e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0555_001.markers.yaml, hash: 'sha256:1bc572b5217b6e0231e1be7e5b9c19ed73948e0039c115dd7ef85ce525c961e7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 能淨一切眼疾病陀羅尼經
   type: juan
   level: 1
-hash: sha256:590b853601345f7bdd707a29fda4fcd0fe46cf0cdd7b2f6cb072a8bba5de6d0a
+hash: sha256:afce1e21ccdc5ec7ca0f613dad964708855050f3c691ace30f0457878910d5a5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
